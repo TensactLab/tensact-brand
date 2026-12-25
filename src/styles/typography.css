@@ -1,0 +1,17 @@
+body { font-family: var(--font); font-size: 15px; line-height: 1.65; color: var(--ink); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, figure, dl, dd, ul, ol, pre { margin: 0; }
+h1, h2 { font-weight: 400; letter-spacing: -0.04em; line-height: 1.1; }
+.h1 { font-size: clamp(30px, 5.4vw, 58px); font-weight: 400; letter-spacing: -0.04em; line-height: 1.1; }
+.h2 { font-size: clamp(25px, 3.4vw, 38px); font-weight: 400; letter-spacing: -0.04em; line-height: 1.1; }
+.h3 { font-size: 18px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.35; }
+.accent { color: var(--muted); }
+.lede { font-size: clamp(15px, 1.4vw, 16px); color: var(--secondary); max-width: 60ch; }
+.body-text { font-size: 15px; line-height: 1.65; }
+.label { font-size: 11px; line-height: 1.5; text-transform: uppercase; letter-spacing: 0.14em; color: var(--secondary); }
+.meta { font-size: 12px; line-height: 1.5; color: var(--secondary); }
+.button-sample { font-size: 14px; font-weight: 500; line-height: 1.2; }
+strong, th { font-weight: 500; }
+em, i, address { font-style: normal; }
+a { color: inherit; text-underline-offset: 3px; }
+code, pre { font-family: var(--font); font-size: 13px; }
+.statement { font-size: clamp(20px, 2.4vw, 26px); line-height: 1.4; letter-spacing: -0.02em; }

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "paper",
+    "name": "Paper",
+    "value": "#F2EFE9",
+    "usage": "Main background"
+  },
+  {
+    "id": "ink",
+    "name": "Ink",
+    "value": "#101110",
+    "usage": "Main text and primary buttons"
+  },
+  {
+    "id": "deep-ink",
+    "name": "Deep Ink",
+    "value": "#121311",
+    "usage": "Dark sections and modals"
+  },
+  {
+    "id": "card",
+    "name": "Card",
+    "value": "#FBFAF6",
+    "usage": "Cards and content surfaces"
+  },
+  {
+    "id": "secondary",
+    "name": "Secondary",
+    "value": "#4A4D49",
+    "usage": "Supporting text"
+  },
+  {
+    "id": "muted",
+    "name": "Muted",
+    "value": "#92958F",
+    "usage": "Quiet and disabled text"
+  },
+  {
+    "id": "soft-fill",
+    "name": "Soft Fill",
+    "value": "rgba(16,17,16,.08)",
+    "usage": "Chips and logo tiles"
+  },
+  {
+    "id": "line",
+    "name": "Line",
+    "value": "rgba(16,17,16,.20)",
+    "usage": "Dividers"
+  },
+  {
+    "id": "project-tan",
+    "name": "Project Tan",
+    "value": "#E6E2D7",
+    "usage": "Project surfaces"
+  },
+  {
+    "id": "project-tan-hover",
+    "name": "Project Tan Hover",
+    "value": "#DDD8CA",
+    "usage": "Project hover"
+  },
+  {
+    "id": "hover-ink",
+    "name": "Hover Ink",
+    "value": "#242624",
+    "usage": "Button hover"
+  },
+  {
+    "id": "accent-lime",
+    "name": "Accent Lime",
+    "value": "#C6F36B",
+    "usage": "Restrained accent"
+  }
+]

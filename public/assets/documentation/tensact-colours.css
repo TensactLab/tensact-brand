@@ -1,0 +1,14 @@
+:root {
+  --tensact-paper: #F2EFE9;
+  --tensact-ink: #101110;
+  --tensact-deep-ink: #121311;
+  --tensact-card: #FBFAF6;
+  --tensact-secondary: #4A4D49;
+  --tensact-muted: #92958F;
+  --tensact-soft-fill: rgba(16,17,16,.08);
+  --tensact-line: rgba(16,17,16,.20);
+  --tensact-project-tan: #E6E2D7;
+  --tensact-project-tan-hover: #DDD8CA;
+  --tensact-hover-ink: #242624;
+  --tensact-accent-lime: #C6F36B;
+}
